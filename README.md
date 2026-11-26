@@ -206,3 +206,9 @@ Potential additions include:
 **Built for the COPA90 Production Team.**
 
 Designed to make production media management simpler, safer and more consistent.
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).
+
+Copyright (c) Antonio R
