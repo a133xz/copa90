@@ -4,14 +4,6 @@ A dedicated media ingestion and backup application built for the COPA90 producti
 
 ## Why This Project Exists
 
-Video production generates large amounts of footage across multiple cameras, shoot days and recording sessions. Managing that footage reliably is critical, particularly when working with tight production schedules, multiple camera operators and limited time between shoots.
-
-Traditionally, offloading media involves manually creating folders, naming card dumps, tracking roll numbers and making sure footage is backed up correctly. This introduces unnecessary friction and creates opportunities for human error.
-
-The COPA90 Ingest Tool exists to make this process consistent, organised and reliable.
-
-It provides a centralised workflow for offloading camera media, automatically managing folder structures and maintaining sequential card numbering across an entire production.
-
 The goal is simple:
 
 **Spend less time managing media and more time creating it, without compromising the safety or organisation of production footage.**
@@ -123,8 +115,6 @@ graph TD
     A2 --> C3["CARD_03"]
 ```
 
-This creates a consistent production-wide numbering system, making it easier to track media across multiple days of filming.
-
 ## Backup Workflow
 
 Media safety is a priority.
@@ -186,10 +176,6 @@ Code signing and notarisation may be required before distributing the applicatio
 
 ## Future Development
 
-The long-term vision is to evolve the application into a comprehensive production media management dashboard.
-
-Potential additions include:
-
 - Real-time ingestion queue monitoring.
 - Multi-drive status and backup monitoring.
 - Transfer progress and verification reporting.
@@ -199,13 +185,7 @@ Potential additions include:
 
 ### UI Direction
 
-\<img src="./public/mockup.png" width="500" alt="COPA90 UI Proposal" />
-
----
-
-**Built for the COPA90 Production Team.**
-
-Designed to make production media management simpler, safer and more consistent.
+<img src="./public/mockup.png" width="500" alt="COPA90 UI Proposal" />
 
 ## License
 
